@@ -1,0 +1,75 @@
+{
+  "tool": "ts_ratio",
+  "version": "1.0.0",
+  "timestamp_utc": "2026-08-30T12:22:16Z",
+  "python_version": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "numpy_version": "2.5.2",
+  "input_path": "save.txt",
+  "input_sha256": "f780fe13d0f3474779b9f32dede53d55d0792e8b3b57b079d04dbcda687755c0",
+  "cli_options": {
+    "ref_port": 2,
+    "format": "RI",
+    "output": "out/save_corr.s9p"
+  },
+  "per_lane_stats": {
+    "S21": {
+      "orig_db_min": -13.05983600067771,
+      "orig_db_max": -5.109560937352864,
+      "orig_db_ripple": 7.950275063324845,
+      "corr_db_min": -9.643274665532871e-16,
+      "corr_db_max": 0.0
+    },
+    "S31": {
+      "orig_db_min": -13.061585721593232,
+      "orig_db_max": -5.53342971691365,
+      "orig_db_ripple": 7.528156004679582,
+      "corr_db_min": 0.0017497209155209836,
+      "corr_db_max": 0.42386877956078595
+    },
+    "S41": {
+      "orig_db_min": -13.6947065261059,
+      "orig_db_max": -11.38929023318887,
+      "orig_db_ripple": 2.3054162929170303,
+      "corr_db_min": 0.6348705254281896,
+      "corr_db_max": 6.94442154728259
+    },
+    "S51": {
+      "orig_db_min": -13.695627414347129,
+      "orig_db_max": -11.728690162286131,
+      "orig_db_ripple": 1.9669372520609976,
+      "corr_db_min": 0.6357914136694207,
+      "corr_db_max": 7.325395862735043
+    },
+    "S61": {
+      "orig_db_min": -19.890542962768297,
+      "orig_db_max": -14.264993770830097,
+      "orig_db_ripple": 5.6255491919382,
+      "corr_db_min": 1.2051577701523886,
+      "corr_db_max": 14.780982025415435
+    },
+    "S71": {
+      "orig_db_min": -20.22539620995632,
+      "orig_db_max": -14.265293705064447,
+      "orig_db_ripple": 5.960102504891871,
+      "corr_db_min": 1.2054577043867383,
+      "corr_db_max": 15.115835272603457
+    },
+    "S81": {
+      "orig_db_min": -28.10875871885891,
+      "orig_db_max": -14.651051506153035,
+      "orig_db_ripple": 13.457707212705873,
+      "corr_db_min": 1.591215505475326,
+      "corr_db_max": 22.999197781506044
+    },
+    "S91": {
+      "orig_db_min": -28.18543015969315,
+      "orig_db_max": -14.651044321256173,
+      "orig_db_ripple": 13.534385838436979,
+      "corr_db_min": 1.591208320578466,
+      "corr_db_max": 23.075869222340287
+    },
+    "max_correction_db": 23.075869222340287,
+    "passive": false,
+    "verification_spread_db": 7.105427357601002e-15
+  }
+}
